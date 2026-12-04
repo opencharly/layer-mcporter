@@ -42,8 +42,7 @@ mcporter call <tool> # call an MCP tool
 - `charly.yml` — the `mcporter:` candy entity (the `require:`, the `check:`
   assertions, and the embedded `mcporter-skill:` skill entity).
 - `package.json` — pins the `mcporter` npm package.
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
